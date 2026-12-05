@@ -34,6 +34,9 @@
 		"ServerPlayerMixin",
 		"StringTagMixin",
 		"StringUtilMixin",
+		"yes_steve_model.ModelCommandMixin",
+		"yes_steve_model.MoLangCommandMixin",
+		"yes_steve_model.PlayAnimationCommandMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1
