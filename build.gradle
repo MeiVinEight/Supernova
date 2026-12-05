@@ -60,6 +60,7 @@ dependencies {
 	// Fabric API. This is technically optional, but you probably want it anyway.
 	implementation "net.fabricmc.fabric-api:fabric-api:${project.fabric_version}"
 	implementation ':ForgeConfigAPIPort:v26.1.5-mc26.1.x-Fabric'
+	implementation ":fox-model-loader:1.3.6-fa26.1.x"
 	//modImplementation "maven.modrinth:modmenu:11.0.1"
 	//implementation "maven.modrinth:placeholder-api:2.4.2+1.21"
 	//modCompileOnly ":ServerReplay:1.2.10+mc1.21.1"
