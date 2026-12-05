@@ -27,6 +27,8 @@
 		"PersistentProjectileEntityMixin",
 		"PlayerMixin",
 		"ProjectileMixin",
+		"ReferenceMixin",
+		"RuinedPortalStructureMixin",
 		"ServerGamePacketListenerImplMixin",
 		"ServerPlayerGameModeMixin",
 		"ServerPlayerMixin",
