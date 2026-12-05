@@ -4,7 +4,6 @@ import net.fabricmc.fabric.api.client.networking.v1.ClientPlayNetworking;
 import net.minecraft.client.player.ClientInput;
 import net.minecraft.client.player.LocalPlayer;
 import org.mve.sn.KeyboardHandler;
-import org.mve.sn.Supernova;
 import org.mve.sn.client.SupernovaClient;
 import org.mve.sn.network.ServerboundKeyboardEvent;
 import org.spongepowered.asm.mixin.Mixin;
